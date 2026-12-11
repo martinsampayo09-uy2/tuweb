@@ -121,6 +121,16 @@ radio-player{display:block;width:100%;height:100%}
 .hero-sub .typewriter-cursor.terminado::after{animation:none;opacity:0}
 @keyframes blinkCursor{0%,100%{opacity:1}50%{opacity:0}}
 
+/* ===== CUADRADITOS EN DOBLE FILA (OTRAS WEBS) ===== */
+.otras-webs-seccion{max-width:1050px;margin:18px auto 34px;padding:0 5%}
+.cuadraditos-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.cuadradito-card{background:rgba(11,27,46,.86);backdrop-filter:blur(8px);border:1px solid var(--border);border-radius:14px;padding:16px 14px;text-decoration:none;color:var(--texto);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;aspect-ratio:1 / 0.82;transition:.28s ease;box-shadow:0 6px 18px rgba(0,0,0,.22)}
+.cuadradito-card:hover{transform:translateY(-4px);border-color:var(--azul);background:rgba(15,41,66,.95);box-shadow:0 12px 26px rgba(8,189,245,.22)}
+.cuadradito-ico{font-size:24px;line-height:1}
+.cuadradito-titulo{font-size:14px;font-weight:900;color:#fff;letter-spacing:.4px}
+.cuadradito-sub{font-size:11px;color:var(--azul);font-weight:700;word-break:break-word;line-height:1.25}
+/* =============================================== */
+
 .planes-seccion{max-width:1050px;margin:20px auto 50px;padding:0 5%}
 .titulo{text-align:center;margin-bottom:25px}
 .titulo h2{font-size:26px;letter-spacing:2px}
@@ -316,6 +326,12 @@ nav a{font-size:14px;font-weight:800;letter-spacing:.5px}
 .solicita-widget h3{font-size:13px;margin-bottom:2px}
 .solicita-widget p{font-size:10.5px;margin-bottom:5px}
 .btn-solicita-mini{padding:5px 12px;font-size:11px;border-radius:5px}
+.otras-webs-seccion{padding:0 4%;margin:14px auto 28px}
+.cuadraditos-grid{gap:10px}
+.cuadradito-card{padding:12px 8px;border-radius:12px;aspect-ratio:1 / 0.85}
+.cuadradito-ico{font-size:20px}
+.cuadradito-titulo{font-size:12.5px}
+.cuadradito-sub{font-size:10px}
 .contacto-box{grid-template-columns:1fr;gap:18px;padding:18px 14px}
 .testimonio-card{width:300px}
 .fab-stack{bottom:18px;right:18px;gap:10px}
@@ -346,6 +362,7 @@ nav a{font-size:14px;font-weight:800;letter-spacing:.5px}
 </style>
 <script>
 document.addEventListener("contextmenu",e=>e.preventDefault());
+document.addEventListener("dblclick",e=>{const tag=e.target&&e.target.tagName?e.target.tagName.toLowerCase():"";if(tag!=="input"&&tag!=="textarea"&&tag!=="select"){e.preventDefault();}});
 document.addEventListener("keydown",e=>{const b=e.key==="F12"||e.key==="F8"||(e.ctrlKey&&e.shiftKey&&(e.key==="I"||e.key==="J"||e.key==="C"))||(e.ctrlKey&&(e.key==="u"||e.key==="U"));if(b){e.preventDefault();e.stopPropagation();return false;}});</script></head><body id="inicio">
 
 <div id="toastContainer" aria-live="polite"></div>
@@ -363,6 +380,7 @@ document.addEventListener("keydown",e=>{const b=e.key==="F12"||e.key==="F8"||(e.
 <div class="header-actions"><button class="menu" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button></div>
 <nav id="nav" aria-label="Menú principal">
 <a href="#inicio">Inicio</a>
+<a href="#otras-webs">Otras Webs</a>
 <a href="#planes">Planes Web</a>
 <a href="#" id="navBtnSugerencias">Sugerencia</a>
 <a href="#contacto">Contacto</a>
@@ -386,6 +404,8 @@ document.addEventListener("keydown",e=>{const b=e.key==="F12"||e.key==="F8"||(e.
 <div class="widget-cell"><radio-player></radio-player></div>
 <div class="widget-cell"><a href="#" class="solicita-widget" id="widgetSugerencia"><h3>💡 SUGERENCIA</h3><p>Ayúdanos a mejorar</p><div class="btn-solicita-mini">ESCRIBIR</div></a></div></div></div>
 
+
+
 <section class="planes-seccion" id="planes">
 <div class="titulo"><h2>💼 PLANES WEB</h2><p>Opciones adaptadas a tu negocio o emprendimiento</p></div>
 <div class="plan-container">
@@ -402,6 +422,35 @@ document.addEventListener("keydown",e=>{const b=e.key==="F12"||e.key==="F8"||(e.
   </ul>
   <a href="https://wa.me/59899295848?text=Hola,%20me%20interesa%20el%20Plan%20Gratis%20en%20Vercel%20desde%20Tu%20Web%20.COM" target="_blank" rel="noopener noreferrer" class="btn-plan basico"><i class="fab fa-whatsapp"></i> Consultar Plan Gratis</a>
 </div>
+
+
+
+<section class="otras-webs-seccion" id="otras-webs" aria-label="Otras webs destacadas">
+<div class="cuadraditos-grid">
+<a href="  " target="_blank" rel="noopener noreferrer" class="cuadradito-card">
+<span class="cuadradito-ico">🫧</span>
+<span class="cuadradito-titulo">Lavadero</span>
+<span class="cuadradito-sub">lavaderounion.vercel.app</span>
+</a>
+<a href="  " target="_blank" rel="noopener noreferrer" class="cuadradito-card">
+<span class="cuadradito-ico">⚖️</span>
+<span class="cuadradito-titulo">Pablo</span>
+<span class="cuadradito-sub">pabloalesandre.vercel.app</span>
+</a>
+<a href="  " target="_blank" rel="noopener noreferrer" class="cuadradito-card">
+<span class="cuadradito-ico">💆</span>
+<span class="cuadradito-titulo">Masaje</span>
+<span class="cuadradito-sub">masajesi.vercel.app</span>
+</a>
+<a href="  " target="_blank" rel="noopener noreferrer" class="cuadradito-card">
+<span class="cuadradito-ico">🛒</span>
+<span class="cuadradito-titulo">Tinmar</span>
+<span class="cuadradito-sub">tinmar.vercel.app</span>
+</a></div></section>
+
+
+
+
 
 <div class="plan-card">
   <h3>Plan Básico (.com)</h3>
@@ -479,6 +528,8 @@ document.addEventListener("keydown",e=>{const b=e.key==="F12"||e.key==="F8"||(e.
 <label for="wqMensaje">Mensaje</label>
 <textarea id="wqMensaje" rows="2" placeholder="Contame brevemente qué necesitás..." required></textarea>
 <button type="submit" class="wa-quick-btn"><i class="fab fa-whatsapp"></i> Enviar a WhatsApp</button></form></div></section>
+
+<button type="button" id="backToTop" aria-label="Volver arriba">↑</button>
 
 <div class="fab-stack">
 <a href="https://wa.me/59899295848?text=Hola,%20vengo%20desde%20Tu%20Web%20.COM" target="_blank" rel="noopener noreferrer" class="wa-fab" title="WhatsApp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
