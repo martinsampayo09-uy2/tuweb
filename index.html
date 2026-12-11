@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="theme-color" content="#061323">
+<title>Tu Web .COM | Servicios y Diseño Web en Montevideo</title>
+<meta name="description" content="Portal Tu Web .COM: diseño web profesional, en Montevideo, Uruguay. Planes web mensuales y anuales.">
+<meta name="author" content="Tu Web .COM">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Tu Web .COM | Servicios y Diseño Web">
+<meta property="og:description" content="Diseño web profesional y servicios integrales en Montevideo. Atención 24 horas.">
+<meta property="og:image" content="https://i.ibb.co/G3vx9HvY/Screenshot-20261105-165211-Chat-GPT.jpg">
+<meta property="og:url" content="https://tuweb.com">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_UY">
+<meta property="og:site_name" content="Tu Web .COM">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tu Web .COM | Servicios y Diseño Web">
+<meta name="twitter:description" content="Diseño web profesional y servicios integrales en Montevideo.">
+<meta name="twitter:image" content="https://i.ibb.co/G3vx9HvY/Screenshot-20261105-165211-Chat-GPT.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Tu Web .COM","url":"https://tuweb.com","telephone":"+59899295848","email":"martinsampayo9@gmail.com","description":"Portal de negocios, servicios y diseño web profesional en Montevideo, Uruguay.","image":"https://i.ibb.co/G3vx9HvY/Screenshot-20261105-165211-Chat-GPT.jpg","address":{"@type":"PostalAddress","addressLocality":"Montevideo","addressCountry":"UY"},"openingHours":"Mo-Su 00:00-23:59","priceRange":"$$"}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--azul:#08bdf5;--azul-hover:#0696c4;--verde-neon:#00ff88;--fondo:#061323;--card:#0b1b2e;--texto:#fff;--subtexto:#b5c7d9;--border:#164365}
+html{scroll-behavior:smooth}
+body{font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;background:var(--fondo);color:var(--texto);overflow-x:hidden;position:relative;min-height:100vh}
+.bg-fx{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:radial-gradient(ellipse at 50% 30%,#0a2742 0%,#061323 60%,#040c18 100%)}
+.bg-fx .orb{position:absolute;border-radius:50%;filter:blur(100px);opacity:.32;will-change:transform}
+.bg-fx .orb.o1{width:620px;height:620px;background:#08bdf5;top:-200px;left:-180px;animation:orbFloat1 22s ease-in-out infinite}
+.bg-fx .orb.o2{width:520px;height:520px;background:#0a6e9e;bottom:-180px;right:-160px;animation:orbFloat2 28s ease-in-out infinite}
+.bg-fx .orb.o3{width:420px;height:420px;background:#0f4c75;top:38%;left:58%;animation:orbFloat3 32s ease-in-out infinite}
+.bg-fx .orb.o4{width:360px;height:360px;background:#08bdf5;top:65%;left:-140px;opacity:.22;animation:orbFloat2 36s ease-in-out infinite reverse}
+.bg-fx .orb.o5{width:320px;height:320px;background:#0696c4;top:12%;right:8%;opacity:.2;animation:orbFloat1 26s ease-in-out infinite reverse}
+@keyframes orbFloat1{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(80px,60px) scale(1.2)}}
+@keyframes orbFloat2{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-70px,-50px) scale(1.15)}}
+@keyframes orbFloat3{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(50px,-70px) scale(1.1)}}
+.bg-fx .stars{position:absolute;inset:0}
+.bg-fx .stars i{position:absolute;background:#fff;border-radius:50%;opacity:.7;box-shadow:0 0 6px rgba(126,239,255,.9);animation:twinkle 3s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.2;transform:scale(.7)}50%{opacity:1;transform:scale(1.2)}}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+@keyframes fadeInText{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+header{height:76px;background:rgba(6,16,30,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 5%;position:sticky;top:0;z-index:100;gap:10px;animation:headerIn .8s ease both}
+@keyframes headerIn{from{transform:translateY(-100%);opacity:0}to{transform:translateY(0);opacity:1}}
+header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,transparent,var(--azul),transparent);background-size:200% 100%;animation:lineFlow 4s linear infinite}
+@keyframes lineFlow{from{background-position:200% 0}to{background-position:-200% 0}}
+
+.logo{display:flex;align-items:center;gap:12px;color:var(--texto);text-decoration:none;font-size:24px;font-weight:900;letter-spacing:1px;transition:.3s}
+.logo:hover{filter:drop-shadow(0 0 10px rgba(8,189,245,.8))}
+.logo img{height:54px;width:54px;border-radius:12px;border:2px solid var(--azul);object-fit:cover;background:#061323;padding:0;box-shadow:0 0 14px rgba(8,189,245,.7);transition:.3s}
+.logo:hover img{transform:scale(1.08) rotate(-3deg);box-shadow:0 0 22px rgba(8,189,245,1)}
+.logo span{font-size:24px;color:var(--texto);font-weight:900;letter-spacing:1px}
+.logo .com{color:var(--verde-neon)}
+nav{display:flex;align-items:center;gap:16px}
+nav a{color:var(--subtexto);text-decoration:none;font-size:12px;font-weight:bold;transition:.3s;text-transform:uppercase;position:relative}
+nav a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--azul);transition:.3s}
+nav a:hover{color:var(--azul)}
+nav a:hover::after{width:100%}
+.header-actions{display:flex;align-items:center;gap:12px}
+.menu{display:none;background:none;border:0;color:var(--texto);font-size:28px;cursor:pointer;padding:4px 8px;transition:.3s}
+.menu:hover{color:var(--azul);transform:rotate(90deg)}
+.marquee{width:100%;overflow:hidden;background:linear-gradient(90deg,rgba(8,37,48,.85),rgba(10,58,72,.85),rgba(8,37,48,.85));background-size:200% 100%;border-top:1px solid #197b8b;border-bottom:1px solid #197b8b;padding:8px 0;animation:marqueeBg 6s linear infinite}
+@keyframes marqueeBg{from{background-position:0 0}to{background-position:200% 0}}
+.marquee-track{display:inline-flex;white-space:nowrap;animation:mover 28s linear infinite;will-change:transform}
+.marquee-track span{color:#c6f8ff;font-size:13px;font-weight:700;letter-spacing:1px;padding:0 26px;text-shadow:0 0 6px rgba(0,220,240,.5)}
+.marquee-track span::after{content:"◆";color:var(--azul);margin-left:26px;font-size:10px;display:inline-block;animation:spinSlow 3s linear infinite}
+@keyframes mover{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}}
+
+/* ===== WIDGETS COMPACTOS pegados al hero ===== */
+.widgets{width:100%;max-width:1250px;margin:-8px auto 12px;padding:0 5%}
+.widget-panel{background:transparent;backdrop-filter:none;border:none;box-shadow:none;display:grid;grid-template-columns:repeat(4,1fr);overflow:visible;position:relative;animation:widgetIn .7s cubic-bezier(.2,.9,.3,1.2) both}
+@keyframes widgetIn{from{opacity:0;transform:translateY(30px) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}
+.widget-cell{position:relative;min-height:105px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px 6px;transition:transform .3s ease}
+.widget-cell:hover{transform:translateY(-3px)}
+#reloj-lluvia{position:relative}
+#reloj-lluvia canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+#reloj-lluvia .contenido{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%}
+#reloj-lluvia #hora{font-size:clamp(24px,2.6vw,34px);font-weight:900;color:#e0ffff;font-family:monospace;text-shadow:0 0 15px rgba(126,239,255,.9);line-height:1}
+#reloj-lluvia #fecha{color:#b0e0e6;font-size:clamp(10.5px,1.1vw,13px);margin-top:4px;text-shadow:0 0 8px rgba(126,239,255,.6);line-height:1.25;font-weight:700}
+.clima-container{background:transparent;border:none;box-shadow:none;backdrop-filter:none;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;width:100%}
+.clima-header{width:100%;display:flex;justify-content:space-between;align-items:center;gap:4px;margin-bottom:3px;padding:0 4px}
+.clima-header h3{font-size:11px;color:#c6f8ff;font-weight:800;letter-spacing:.4px;text-shadow:0 0 10px rgba(0,230,255,.7)}
+.clima-header .ubicacion{font-size:9px;color:#70efff;background:transparent;padding:1px 0;font-weight:700;white-space:nowrap;text-shadow:0 0 6px rgba(0,230,255,.5)}
+.clima-body{display:flex;align-items:center;justify-content:space-between;gap:6px;width:100%;padding:0 4px}
+.clima-temp{font-size:26px;font-weight:900;color:#e0ffff;line-height:1;font-family:monospace;text-shadow:0 0 18px rgba(126,239,255,1),0 0 35px rgba(8,189,245,.6)}
+.clima-desc-small{font-size:10px;color:#b0e0e6;margin-top:2px;font-weight:700;text-transform:capitalize;line-height:1.15;text-shadow:0 0 8px rgba(126,239,255,.5)}
+.clima-icon{font-size:28px;filter:drop-shadow(0 0 15px rgba(126,239,255,.8));animation:climaFloat 3s ease-in-out infinite}
+@keyframes climaFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-4px) scale(1.06)}}
+.clima-detalles{display:grid;grid-template-columns:1fr 1fr;gap:2px 4px;margin-top:4px;font-size:9px;color:#b0e0e6;background:transparent;padding:3px 2px 0;border-radius:6px;width:100%;font-weight:700;line-height:1.15}
+.clima-loading,.clima-error{font-size:10.5px;text-align:center;padding:6px 0;color:#b0e0e6;font-weight:700}
+.clima-error{color:#fca5a5}
+.clima-retry{margin-top:4px;background:rgba(8,189,245,.18);border:1px solid var(--azul);color:#c6f8ff;padding:3px 8px;border-radius:6px;font-size:10px;font-weight:700;cursor:pointer}
+.clima-retry:hover{background:var(--azul);color:#001321}
+radio-player{display:block;width:100%;height:100%}
+.solicita-widget{background:transparent;border:none;box-shadow:none;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;text-decoration:none;transition:.3s;cursor:pointer;width:100%}
+.solicita-widget:hover{transform:translateY(-3px)}
+.solicita-widget h3{font-size:14px;color:#fff;margin-bottom:3px;letter-spacing:.6px;font-weight:900;line-height:1.15;text-shadow:0 0 12px rgba(8,189,245,.6)}
+.solicita-widget p{color:#b5c7d9;font-size:11px;margin-bottom:6px;line-height:1.2;font-weight:600;text-shadow:0 0 6px rgba(8,189,245,.3)}
+.btn-solicita-mini{background:var(--azul);color:#001321;padding:6px 14px;border-radius:6px;font-weight:900;font-size:12px;box-shadow:0 0 15px rgba(8,189,245,.6);animation:miniPulse 2.4s ease-in-out infinite}
+@keyframes miniPulse{50%{box-shadow:0 0 25px rgba(8,189,245,1);transform:scale(1.05)}}
+/* =============================================== */
+
+.hero{min-height:auto;padding:70px 6% 30px;display:flex;align-items:center;justify-content:flex-start;position:relative;overflow:hidden;background:transparent}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 80%,rgba(8,189,245,.14),transparent 55%);animation:heroGlow 8s ease-in-out infinite;z-index:1;pointer-events:none}
+@keyframes heroGlow{50%{opacity:.45}}
+.hero-text{max-width:620px;position:relative;z-index:2;animation:heroTextIn 1s cubic-bezier(.2,.9,.3,1) both}
+@keyframes heroTextIn{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
+.hero h1{font-size:clamp(40px,6vw,66px);font-weight:900;margin:8px 0;color:#fff;line-height:1.05;background:linear-gradient(90deg,#fff 0%,#fff 40%,var(--azul) 50%,#fff 60%,#fff 100%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shimmer 4s linear infinite;text-shadow:0 4px 30px rgba(0,0,0,.4)}
+@keyframes shimmer{to{background-position:-200% center}}
+.hero h1 span{-webkit-text-fill-color:var(--azul);display:inline-block;animation:spinSlow 5s linear infinite}
+.hero h2{font-size:clamp(16px,2.4vw,22px);margin-bottom:0;color:#c6d8ea;font-weight:800;letter-spacing:1.5px;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.hero-particles{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hero-particles i{position:absolute;width:4px;height:4px;border-radius:50%;background:var(--azul);box-shadow:0 0 8px var(--azul);animation:floatParticle linear infinite}
+@keyframes floatParticle{0%{transform:translateY(100vh) scale(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(-20vh) scale(1);opacity:0}}
+.hero-sub .typewriter-cursor::after{content:"|";color:var(--azul);animation:blinkCursor .7s step-end infinite;margin-left:2px;font-weight:300}
+.hero-sub .typewriter-cursor.terminado::after{animation:none;opacity:0}
+@keyframes blinkCursor{0%,100%{opacity:1}50%{opacity:0}}
+
+.planes-seccion{max-width:1050px;margin:20px auto 50px;padding:0 5%}
+.titulo{text-align:center;margin-bottom:25px}
+.titulo h2{font-size:26px;letter-spacing:2px}
+.titulo p{color:var(--subtexto);margin-top:8px;font-size:13.5px}
+.plan-container{display:flex;justify-content:center;align-items:stretch;gap:24px;flex-wrap:wrap}
+.plan-card{background:rgba(11,27,46,.85);backdrop-filter:blur(10px);border:1px solid var(--border);border-radius:18px;padding:32px 26px;width:100%;max-width:320px;display:flex;flex-direction:column;position:relative;transition:.35s}
+.plan-card:hover{transform:translateY(-6px);border-color:var(--azul);box-shadow:0 15px 35px rgba(8,189,245,.2)}
+.plan-card.popular{border:2px solid var(--verde-neon);box-shadow:0 0 30px rgba(0,255,136,.12)}
+.popular-tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:linear-gradient(90deg,var(--azul),var(--verde-neon));color:#001321;padding:4px 16px;border-radius:20px;font-size:11px;font-weight:900;letter-spacing:.5px;white-space:nowrap}
+.plan-card h3{font-size:20px;color:#fff;margin-bottom:4px}
+.plan-sub{color:var(--subtexto);font-size:12.5px;margin-bottom:16px}
+.plan-price{font-size:26px;font-weight:900;color:var(--azul);padding-bottom:14px;margin-bottom:18px;border-bottom:1px solid var(--border)}
+.plan-price span{font-size:12px;font-weight:600;color:var(--subtexto)}
+.plan-card ul{list-style:none;margin-bottom:24px;flex:1}
+.plan-card ul li{color:var(--subtexto);font-size:13px;margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.plan-card ul li i{color:var(--verde-neon)}
+.btn-plan{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:11px 16px;border-radius:10px;font-weight:800;font-size:13px;text-decoration:none;transition:.3s}
+.btn-plan.basico{background:rgba(8,189,245,.15);color:#fff;border:1px solid var(--azul)}
+.btn-plan.basico:hover{background:var(--azul);color:#001321}
+.btn-plan.premium{background:linear-gradient(90deg,var(--azul),var(--verde-neon));color:#001321;box-shadow:0 4px 20px rgba(0,255,136,.25)}
+.btn-plan.premium:hover{filter:brightness(1.08);transform:translateY(-2px)}
+
+.carrusel-testimonios{width:100%;max-width:1250px;margin:auto;overflow:hidden;position:relative;padding:10px 0}
+.carrusel-testimonios::before,.carrusel-testimonios::after{content:"";position:absolute;top:0;bottom:0;width:80px;z-index:2;pointer-events:none}
+.carrusel-testimonios::before{left:0;background:linear-gradient(90deg,rgba(6,19,35,.7),transparent)}
+.carrusel-testimonios::after{right:0;background:linear-gradient(270deg,rgba(6,19,35,.7),transparent)}
+.carrusel-track{display:flex;gap:18px;width:max-content;animation:carruselMov 25s linear infinite}
+.carrusel-track:hover{animation-play-state:paused}
+.testimonio-card{background:rgba(11,27,46,.82);backdrop-filter:blur(8px);border:1px solid var(--border);border-radius:15px;padding:20px;box-shadow:0 5px 20px rgba(0,0,0,.2);display:flex;flex-direction:column;justify-content:space-between;width:360px;flex-shrink:0;transition:.35s}
+.testimonio-card:hover{transform:translateY(-8px) scale(1.02);border-color:var(--azul);box-shadow:0 15px 35px rgba(8,189,245,.3)}
+.estrellas{color:#f59e0b;font-size:15px;margin-bottom:8px}
+.testimonio-card p{color:var(--subtexto);font-size:12.5px;line-height:1.5;margin-bottom:14px;font-style:italic}
+.cliente{font-weight:bold;color:var(--texto);font-size:12.5px;display:flex;justify-content:space-between;align-items:center}
+.cliente span{color:var(--azul);font-size:10.5px;font-weight:600}
+@keyframes carruselMov{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+.compartir-box{margin-top:24px;text-align:center;animation:heroTextIn .8s .3s cubic-bezier(.2,.9,.3,1) both}
+.compartir-titulo{color:var(--subtexto);font-size:13px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:14px}
+.compartir-botones{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.btn-compartir{display:inline-flex;align-items:center;gap:7px;background:rgba(11,27,46,.82);backdrop-filter:blur(8px);border:1px solid var(--border);color:var(--subtexto);padding:10px 16px;border-radius:25px;font-size:12px;font-weight:800;cursor:pointer;transition:.3s;letter-spacing:.5px;position:relative;overflow:hidden;font-family:inherit}
+.btn-compartir::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(255,255,255,.15) 0%,transparent 70%);opacity:0;transform:scale(0);transition:.5s}
+.btn-compartir:hover::before{opacity:1;transform:scale(2.5)}
+.btn-compartir:hover{transform:translateY(-3px);color:#fff}
+.btn-compartir .ico{font-size:16px;transition:.3s}
+.btn-compartir:hover .ico{transform:scale(1.2) rotate(-8deg)}
+.btn-compartir.copiar:hover{border-color:var(--azul);box-shadow:0 6px 20px rgba(8,189,245,.4);background:rgba(8,189,245,.15)}
+.btn-compartir.whatsapp:hover{border-color:#25d366;box-shadow:0 6px 20px rgba(37,211,102,.4);background:rgba(37,211,102,.15)}
+.btn-compartir.facebook:hover{border-color:#1877f2;box-shadow:0 6px 20px rgba(24,119,242,.4);background:rgba(24,119,242,.15)}
+.btn-compartir.twitter:hover{border-color:#e0e0e0;box-shadow:0 6px 20px rgba(255,255,255,.25);background:rgba(255,255,255,.1)}
+.btn-compartir.nativo:hover{border-color:#a855f7;box-shadow:0 6px 20px rgba(168,85,247,.4);background:rgba(168,85,247,.15)}
+.btn-compartir.copiado{background:rgba(34,197,94,.2);border-color:#22c55e;color:#4ade80}
+.btn-compartir.copiado .ico{animation:checkPop .5s cubic-bezier(.2,.9,.3,1.5)}
+@keyframes checkPop{0%{transform:scale(0) rotate(-45deg)}60%{transform:scale(1.3) rotate(10deg)}100%{transform:scale(1) rotate(0)}}
+.btn-compartir.nativo{display:none}
+.btn-compartir.nativo.soportado{display:inline-flex}
+
+.solicita-seccion{max-width:900px;margin:25px auto 35px;padding:0 5%}
+.solicita-box{background:linear-gradient(135deg,rgba(10,26,43,.9),rgba(15,41,66,.9));backdrop-filter:blur(8px);border:1px solid var(--azul);border-radius:18px;padding:30px 20px;text-align:center;box-shadow:0 10px 30px rgba(0,189,245,.15);position:relative;overflow:hidden;transition:.4s}
+.solicita-box::before{content:"";position:absolute;inset:-2px;border-radius:18px;padding:2px;background:linear-gradient(120deg,transparent,var(--azul),transparent);background-size:300% 300%;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:borderRotate 5s linear infinite}
+@keyframes borderRotate{to{background-position:300% 300%}}
+.solicita-box:hover{transform:translateY(-5px);box-shadow:0 20px 50px rgba(0,189,245,.35)}
+.solicita-box h2{font-size:22px;color:#fff;margin-bottom:8px;letter-spacing:1px}
+.solicita-box p{color:#b5c7d9;font-size:13.5px;margin-bottom:18px;line-height:1.5}
+.btn-solicita{display:inline-block;background:var(--azul);color:#001321;padding:12px 24px;border-radius:10px;text-decoration:none;font-weight:800;font-size:13.5px;transition:.3s;cursor:pointer;animation:btnGlow 2.5s ease-in-out infinite}
+@keyframes btnGlow{50%{box-shadow:0 0 25px rgba(8,189,245,.9);transform:scale(1.04)}}
+.btn-solicita:hover{background:#fff;transform:scale(1.08);animation:none}
+
+.contacto{max-width:980px;margin:0 auto 35px;padding:0 5%}
+.contacto .titulo{text-align:center;margin-bottom:20px}
+.contacto-box{background:rgba(11,27,46,.82);backdrop-filter:blur(8px);border:1px solid var(--border);border-radius:15px;padding:26px 22px;transition:.35s;display:grid;grid-template-columns:1fr 1.1fr;gap:28px;align-items:start}
+.contacto-box:hover{border-color:var(--azul);box-shadow:0 10px 30px rgba(8,189,245,.15)}
+.contacto-box .info-icon{font-size:14px;margin-bottom:12px;color:var(--subtexto);line-height:1.5;transition:.3s;display:flex;align-items:center;gap:8px;background:rgba(6,16,30,.55);padding:10px 12px;border-radius:10px;border:1px solid rgba(22,67,101,.6)}
+.contacto-box .info-icon:hover{transform:translateX(4px);color:#fff;border-color:var(--azul)}
+.contacto-box .info-icon strong{color:var(--texto)}
+.contacto-box .info-icon a{text-decoration:none;font-weight:700}
+.contacto-box .wa{color:#22c55e}
+.contacto-box .mail{color:var(--azul)}
+.contacto-box .tel{color:var(--azul)}
+.wa-quick-form{display:flex;flex-direction:column;gap:12px;background:rgba(6,16,30,.65);padding:18px;border-radius:12px;border:1px solid var(--border)}
+.wa-quick-form h3{font-size:15px;color:#fff;margin-bottom:2px}
+.wa-quick-form label{font-size:12px;color:var(--subtexto);font-weight:700}
+.wa-quick-form input,.wa-quick-form select,.wa-quick-form textarea{width:100%;padding:10px 12px;background:var(--fondo);border:1px solid var(--border);border-radius:10px;color:var(--texto);font-size:13px;outline:none;font-family:inherit}
+.wa-quick-form input:focus,.wa-quick-form select:focus,.wa-quick-form textarea:focus{border-color:var(--azul)}
+.wa-quick-btn{background:linear-gradient(90deg,#16a34a,#22c55e);color:#fff;border:none;padding:11px 16px;border-radius:10px;font-weight:800;font-size:13px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.3s}
+.wa-quick-btn:hover{filter:brightness(1.1);transform:translateY(-2px)}
+
+.fab-stack{position:fixed;bottom:25px;right:25px;display:flex;flex-direction:column;gap:12px;z-index:999;align-items:center}
+.wa-fab{width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none;box-shadow:0 5px 20px rgba(37,211,102,.5);border:2px solid #fff;transition:.3s}
+.wa-fab:hover{transform:scale(1.12)}
+.chat-fab{background:var(--azul);color:#001321;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:0 5px 25px rgba(8,189,245,.6);text-decoration:none;cursor:pointer;animation:pulseBot 2s infinite;transition:.3s;border:2px solid #fff}
+.chat-fab:hover{transform:scale(1.15) rotate(10deg);background:#fff}
+@keyframes pulseBot{0%{box-shadow:0 0 0 0 rgba(8,189,245,.7)}70%{box-shadow:0 0 0 15px rgba(8,189,245,0)}100%{box-shadow:0 0 0 0 rgba(8,189,245,0)}}
+#backToTop{position:fixed;bottom:25px;left:25px;background:rgba(11,27,46,.92);backdrop-filter:blur(6px);color:var(--azul);width:48px;height:48px;border-radius:50%;border:1px solid var(--azul);display:flex;align-items:center;justify-content:center;font-size:22px;cursor:pointer;z-index:998;opacity:0;pointer-events:none;transition:.3s;box-shadow:0 4px 15px rgba(0,0,0,.4)}
+#backToTop.visible{opacity:1;pointer-events:auto}
+#backToTop:hover{background:var(--azul);color:#001321;transform:translateY(-3px) scale(1.1)}
+
+.chat-container{position:fixed;bottom:165px;right:25px;width:350px;max-width:calc(100vw - 40px);height:450px;background:rgba(11,27,46,.96);border:1px solid var(--azul);border-radius:20px;box-shadow:0 10px 40px rgba(0,0,0,.6);display:flex;flex-direction:column;z-index:1000;overflow:hidden;transform:scale(0);transform-origin:bottom right;transition:transform .3s cubic-bezier(.2,.9,.3,1.2);backdrop-filter:blur(10px)}
+.chat-container.abierto{transform:scale(1)}
+.chat-header{background:linear-gradient(135deg,#082530,#0a3a48);padding:14px 16px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border)}
+.chat-title{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:900;color:#fff}
+.chat-title span{color:var(--azul);font-size:16px;animation:spinSlow 6s linear infinite}
+.chat-cerrar{background:none;border:none;color:var(--subtexto);font-size:18px;cursor:pointer;transition:.2s}
+.chat-cerrar:hover{color:#fff;transform:rotate(90deg)}
+.chat-body{flex:1;padding:14px;overflow-y:auto;display:flex;flex-direction:column;gap:10px;font-size:12.5px}
+.chat-msg{max-width:85%;padding:10px 14px;border-radius:14px;line-height:1.4;animation:msgIn .4s cubic-bezier(.2,.9,.3,1.2) both}
+@keyframes msgIn{from{opacity:0;transform:translateY(10px) scale(.95)}to{opacity:1;transform:translateY(0) scale(1)}}
+.chat-msg.bot{background:#0f2942;color:var(--subtexto);align-self:flex-start;border-bottom-left-radius:4px;border:1px solid var(--border)}
+.chat-msg.user{background:var(--azul);color:#001321;align-self:flex-end;border-bottom-right-radius:4px;font-weight:700}
+.chat-msg a{color:var(--azul);font-weight:bold;text-decoration:underline}
+.chat-input-area{padding:10px;background:rgba(6,16,30,.95);border-top:1px solid var(--border);display:flex;gap:8px}
+.chat-input{flex:1;padding:10px 14px;background:var(--fondo);border:1px solid var(--border);border-radius:12px;color:var(--texto);font-size:12.5px;outline:none}
+.chat-input:focus{border-color:var(--azul);box-shadow:0 0 10px rgba(8,189,245,.3)}
+.chat-send-btn{background:var(--azul);color:#001321;border:none;padding:0 14px;border-radius:12px;font-weight:900;cursor:pointer;transition:.2s}
+.chat-send-btn:hover{background:#fff;transform:scale(1.05)}
+.sugerencias-inline{display:flex;gap:6px;flex-wrap:wrap;padding:0 14px 8px}
+.sugerencias-inline button{background:rgba(8,189,245,.12);border:1px solid rgba(8,189,245,.4);color:#8ed9ff;font-size:10.5px;font-weight:700;padding:5px 10px;border-radius:12px;cursor:pointer;transition:.2s}
+.sugerencias-inline button:hover{background:var(--azul);color:#001321;transform:translateY(-2px)}
+
+#toastContainer{position:fixed;bottom:90px;left:20px;z-index:9999;display:flex;flex-direction:column;gap:10px;width:340px;max-width:calc(100vw - 30px);pointer-events:none}
+.toast{background:linear-gradient(135deg,rgba(11,27,46,.96),rgba(15,41,66,.96));border:1px solid var(--azul);border-left:4px solid var(--azul);border-radius:14px;padding:12px 14px;box-shadow:0 10px 30px rgba(0,0,0,.5),0 0 20px rgba(8,189,245,.25);display:flex;align-items:flex-start;gap:12px;color:var(--texto);font-size:12.5px;line-height:1.4;transform:translateX(-120%);opacity:0;animation:toastIn .5s cubic-bezier(.2,.9,.3,1.2) forwards;pointer-events:auto;position:relative;overflow:hidden;backdrop-filter:blur(10px)}
+.toast.saliendo{animation:toastOut .4s ease forwards}
+.toast::after{content:"";position:absolute;bottom:0;left:0;height:3px;background:var(--azul);width:100%;transform-origin:left;animation:toastBar 5s linear forwards}
+.toast-icono{font-size:22px;flex-shrink:0;line-height:1;margin-top:1px;filter:drop-shadow(0 0 6px rgba(8,189,245,.6));animation:iconWiggle 2.5s ease-in-out infinite}
+@keyframes iconWiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-8deg)}75%{transform:rotate(8deg)}}
+.toast-cuerpo{flex:1;min-width:0}
+.toast-titulo{font-weight:900;font-size:12px;color:var(--azul);letter-spacing:.5px;margin-bottom:3px;text-transform:uppercase}
+.toast-texto{color:var(--subtexto);font-size:12px;font-weight:600;line-height:1.4}
+.toast-texto a{color:var(--azul);text-decoration:none;font-weight:800}
+.toast-texto a:hover{text-decoration:underline}
+.toast-cerrar{background:none;border:none;color:var(--subtexto);font-size:14px;cursor:pointer;padding:0 0 0 4px;line-height:1;flex-shrink:0;transition:.2s}
+.toast-cerrar:hover{color:#fff}
+.toast.verde{border-color:#22c55e;border-left-color:#22c55e}
+.toast.verde .toast-titulo{color:#4ade80}
+.toast.verde::after{background:#22c55e}
+.toast.morado{border-color:#a855f7;border-left-color:#a855f7}
+.toast.morado .toast-titulo{color:#c084fc}
+.toast.morado::after{background:#a855f7}
+@keyframes toastIn{to{transform:translateX(0);opacity:1}}
+@keyframes toastOut{to{transform:translateX(-120%);opacity:0}}
+@keyframes toastBar{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+
+footer{border-top:1px solid var(--border);padding:20px 5%;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;position:relative;background:rgba(6,16,30,.55);backdrop-filter:blur(6px)}
+.footer-top{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;width:100%;font-size:16px;font-weight:900}
+.footer-tagline p{font-size:12px;color:var(--subtexto);letter-spacing:1px;margin:0;font-weight:700}
+.footer-legal{display:flex;gap:15px;align-items:center;justify-content:center;flex-wrap:wrap}
+.footer-legal a{font-size:14px;font-weight:bold;color:var(--azul);text-decoration:none;transition:.3s}
+.footer-legal a:hover{text-decoration:underline;transform:translateY(-2px);display:inline-block}
+.copyright-tinmar{font-size:12px;color:var(--subtexto);margin-top:4px}
+
+.modal-legal{display:none;position:fixed;inset:0;z-index:1100;background:rgba(2,10,18,.85);backdrop-filter:blur(6px);padding:20px;overflow-y:auto}
+.modal-legal.abierto{display:flex;align-items:flex-start;justify-content:center;animation:modalFade .3s ease}
+@keyframes modalFade{from{opacity:0}to{opacity:1}}
+.modal-legal-box{background:rgba(11,27,46,.98);border:1px solid var(--azul);border-radius:18px;max-width:820px;width:100%;margin:40px auto;padding:30px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.6);animation:modalPop .4s cubic-bezier(.2,.9,.3,1.2) both}
+@keyframes modalPop{from{opacity:0;transform:scale(.9) translateY(30px)}to{opacity:1;transform:scale(1) translateY(0)}}
+.modal-legal-box h2{color:var(--texto);font-size:22px;margin-bottom:6px}
+.modal-legal-box .modal-sub{color:var(--azul);font-size:11px;letter-spacing:2px;font-weight:bold;margin-bottom:20px}
+.modal-legal-box h3{color:var(--azul);font-size:15px;margin:18px 0 8px}
+.modal-legal-box p,.modal-legal-box ul{color:var(--subtexto);font-size:13px;line-height:1.7}
+.modal-legal-box ul{margin-left:20px}
+.modal-cerrar{position:absolute;top:14px;right:16px;width:34px;height:34px;border-radius:50%;border:1px solid var(--border);background:var(--fondo);color:var(--texto);font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.3s}
+.modal-cerrar:hover{background:var(--azul);color:#001321;transform:rotate(90deg)}
+.sug-form{display:flex;flex-direction:column;gap:12px;margin-top:15px}
+.sug-form input,.sug-form textarea{width:100%;padding:12px 15px;background:var(--fondo);border:1px solid var(--border);border-radius:10px;color:var(--texto);font-size:13px;outline:none;font-family:inherit;transition:.3s}
+.sug-form input:focus,.sug-form textarea:focus{border-color:var(--azul);box-shadow:0 0 10px rgba(8,189,245,.3)}
+.sug-form textarea{resize:vertical;min-height:90px}
+.sug-btn{background:var(--azul);color:#001321;padding:12px;border:none;border-radius:10px;font-weight:800;font-size:13.5px;cursor:pointer;transition:.3s}
+.sug-btn:hover{background:#fff;transform:scale(1.02)}
+
+@media(max-width:900px){
+    .hero{padding:55px 5% 25px;min-height:auto;background:transparent}
+    .hero-text{max-width:100%;text-align:center}
+    .hero h1{font-size:42px} }
+@media(max-width:750px){
+header{height:65px;padding:0 4%}
+.logo img{height:44px;width:44px;padding:0;border-radius:10px}
+.logo span{font-size:19px}
+.menu{display:block}
+nav{display:none;position:absolute;top:65px;right:0;width:250px;background:rgba(11,27,46,.98);backdrop-filter:blur(12px);padding:25px 20px;flex-direction:column;align-items:flex-start;gap:16px;border-left:1px solid var(--border);border-bottom:1px solid var(--border);box-shadow:-10px 15px 30px rgba(0,0,0,.5);border-bottom-left-radius:16px;max-height:calc(100vh - 65px);overflow-y:auto}
+nav.abierto{display:flex;animation:navIn .3s ease}
+@keyframes navIn{from{opacity:0;transform:translateX(20px)}to{opacity:1;transform:translateX(0)}}
+nav a{font-size:14px;font-weight:800;letter-spacing:.5px}
+.widgets{padding:0 4%;margin:-4px auto 8px}
+.widget-panel{grid-template-columns:repeat(2,1fr)}
+.widget-cell{min-height:95px;padding:6px 5px}
+#reloj-lluvia #hora{font-size:24px}
+#reloj-lluvia #fecha{font-size:10.5px;margin-top:3px}
+.clima-header h3{font-size:10.5px}
+.clima-header .ubicacion{font-size:8.5px}
+.clima-temp{font-size:24px}
+.clima-icon{font-size:26px}
+.clima-desc-small{font-size:9.5px}
+.clima-detalles{font-size:8.5px;gap:2px 3px;padding:2px 2px 0}
+.solicita-widget h3{font-size:13px;margin-bottom:2px}
+.solicita-widget p{font-size:10.5px;margin-bottom:5px}
+.btn-solicita-mini{padding:5px 12px;font-size:11px;border-radius:5px}
+.contacto-box{grid-template-columns:1fr;gap:18px;padding:18px 14px}
+.testimonio-card{width:300px}
+.fab-stack{bottom:18px;right:18px;gap:10px}
+.wa-fab{width:50px;height:50px;font-size:24px}
+.chat-fab{width:54px;height:54px;font-size:25px}
+#backToTop{bottom:20px;left:20px;width:44px;height:44px}
+.chat-container{bottom:145px;right:10px;width:calc(100vw - 20px);height:65vh}
+#toastContainer{bottom:80px;left:10px;right:10px;width:auto;max-width:none}
+.toast{font-size:12px;padding:10px 12px}
+.toast-icono{font-size:20px}
+.toast-titulo{font-size:11px}
+.toast-texto{font-size:11.5px}
+.bg-fx .orb{filter:blur(60px)}
+.bg-fx .orb.o1{width:380px;height:380px}
+.bg-fx .orb.o2{width:320px;height:320px}
+.bg-fx .orb.o3{width:260px;height:260px}
+.bg-fx .orb.o4{width:220px;height:220px}
+.bg-fx .orb.o5{width:200px;height:200px}
+.compartir-botones{gap:8px}
+.btn-compartir{padding:9px 13px;font-size:11px;border-radius:20px}
+.btn-compartir .ico{font-size:14px}
+.hero{padding:45px 5% 20px;min-height:auto;background:transparent}
+.hero h1{font-size:36px}
+}
+@media(min-width:751px) and (max-width:1024px){
+.widget-panel{grid-template-columns:repeat(4,1fr)}
+.widget-cell{min-height:100px} }
+</style>
+<script>
+document.addEventListener("contextmenu",e=>e.preventDefault());
+document.addEventListener("keydown",e=>{const b=e.key==="F12"||e.key==="F8"||(e.ctrlKey&&e.shiftKey&&(e.key==="I"||e.key==="J"||e.key==="C"))||(e.ctrlKey&&(e.key==="u"||e.key==="U"));if(b){e.preventDefault();e.stopPropagation();return false;}});</script></head><body id="inicio">
+
+<div id="toastContainer" aria-live="polite"></div>
+
+<div class="bg-fx" aria-hidden="true">
+<div class="stars" id="bgStars"></div>
+<div class="orb o1"></div>
+<div class="orb o2"></div>
+<div class="orb o3"></div>
+<div class="orb o4"></div>
+<div class="orb o5"></div></div>
+
+<header>
+<a href="#inicio" class="logo"><img src="https://i.ibb.co/G3vx9HvY/Screenshot-20261105-165211-Chat-GPT.jpg" alt="Logo Tu Web"><span>TU WEB<span class="com">.COM</span></span></a>
+<div class="header-actions"><button class="menu" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button></div>
+<nav id="nav" aria-label="Menú principal">
+<a href="#inicio">Inicio</a>
+<a href="#planes">Planes Web</a>
+<a href="#" id="navBtnSugerencias">Sugerencia</a>
+<a href="#contacto">Contacto</a>
+</nav></header>
+
+<div class="marquee">
+<div class="marquee-track">
+<span>🌐 Diseños Web Responsive</span><span> Planes Mensuales y Anuales</span><span>🖋️ Sin contratos</span><span>🚀 Impulsa tu negocio hoy</span>
+<span>🌐 Diseños Web Responsive</span><span> Planes Mensuales y Anuales</span>><span>🖋️ Sin contratos</span><span>🚀 Impulsa tu negocio hoy</span></div></div>
+
+<section class="hero">
+<div class="hero-particles" id="heroParticles" aria-hidden="true"></div>
+<div class="hero-text">
+<h1><span>◎</span>TU WEB .COM</h1>
+<h2 class="hero-sub"><span class="typewriter-text" data-text="Creamos sitios web modernos y conectamos tu negocio con el éxito"></span></h2></div></section>
+
+<div class="widgets">
+<div class="widget-panel">
+<div class="widget-cell" id="reloj-lluvia"><canvas></canvas><div class="contenido"><div id="hora">00:00:00</div><div id="fecha">Cargando fecha...</div></div></div>
+<div class="widget-cell"><div class="clima-container" id="climaWidget"><div class="clima-header"><h3>☀️ Clima</h3><span class="ubicacion">Montevideo</span></div><div id="climaContenedor"><div class="clima-loading">⏳ Cargando...</div></div></div></div>
+<div class="widget-cell"><radio-player></radio-player></div>
+<div class="widget-cell"><a href="#" class="solicita-widget" id="widgetSugerencia"><h3>💡 SUGERENCIA</h3><p>Ayúdanos a mejorar</p><div class="btn-solicita-mini">ESCRIBIR</div></a></div></div></div>
+
+<section class="planes-seccion" id="planes">
+<div class="titulo"><h2>💼 PLANES WEB</h2><p>Opciones adaptadas a tu negocio o emprendimiento</p></div>
+<div class="plan-container">
+
+<div class="plan-card">
+  <h3>Plan Gratis (.vercel.app)</h3>
+  <p class="plan-sub">Ideal para empezar online sin costo</p>
+  <div class="plan-price">$0 <span>hosting Vercel</span></div>
+  <ul>
+    <li><i class="fas fa-check"></i> Subdominio gratis en <strong>.vercel.app</strong></li>
+    <li><i class="fas fa-check"></i> Certificado SSL (HTTPS) incluido</li>
+    <li><i class="fas fa-check"></i> Carga rápida y adaptable a celulares</li>
+    <li><i class="fas fa-check"></i> Botón directo a WhatsApp, secciones y más</li>
+  </ul>
+  <a href="https://wa.me/59899295848?text=Hola,%20me%20interesa%20el%20Plan%20Gratis%20en%20Vercel%20desde%20Tu%20Web%20.COM" target="_blank" rel="noopener noreferrer" class="btn-plan basico"><i class="fab fa-whatsapp"></i> Consultar Plan Gratis</a>
+</div>
+
+<div class="plan-card">
+  <h3>Plan Básico (.com)</h3>
+  <p class="plan-sub">Ideal para profesionales y servicios con dominio propio</p>
+  <div class="plan-price">$ / mes <span>o anual · .com</span></div>
+  <ul>
+    <li><i class="fas fa-check"></i> Dominio propio <strong>.com</strong></li>
+    <li><i class="fas fa-check"></i> Landing Page (1 sección moderna)</li>
+    <li><i class="fas fa-check"></i> Diseño 100% adaptable a celulares</li>
+    <li><i class="fas fa-check"></i> Botón directo a WhatsApp</li>
+  </ul>
+  <a href="https://wa.me/59899295848?text=Hola,%20me%20interesa%20el%20Plan%20B%C3%A1sico%20(.com)%20desde%20Tu%20Web%20.COM" target="_blank" rel="noopener noreferrer" class="btn-plan basico"><i class="fab fa-whatsapp"></i> Consultar Plan Básico</a>
+</div>
+
+<div class="plan-card popular">
+  <div class="popular-tag">MÁS ELEGIDO</div>
+  <h3>Plan Premium (.com)</h3>
+  <p class="plan-sub">Para comercios y catálogos completos con dominio .com</p>
+  <div class="plan-price">$ / mes <span>o anual · .com</span></div>
+  <ul>
+    <li><i class="fas fa-check"></i> Dominio propio <strong>.com</strong> incluido</li>
+    <li><i class="fas fa-check"></i> Sitio web completo multipágina</li>
+    <li><i class="fas fa-check"></i> Catálogo de productos o servicios</li>
+    <li><i class="fas fa-check"></i> Optimización SEO, Google y soporte</li>
+  </ul>
+  <a href="https://wa.me/59899295848?text=Hola,%20me%20interesa%20el%20Plan%20Premium%20(.com)%20desde%20Tu%20Web%20.COM" target="_blank" rel="noopener noreferrer" class="btn-plan premium"><i class="fab fa-whatsapp"></i> Consultar Plan Premium</a>
+</div></div></section>
+
+<section aria-label="Testimonios de clientes">
+<div class="carrusel-testimonios">
+<div class="carrusel-track">
+<div class="testimonio-card"><div><div class="estrellas">★★★★★</div><p>"Excelente atención del estudio jurídico. Me asesoraron de forma clara y rápida con todos los trámites que necesitaba en Montevideo."</p></div><div class="cliente">Carlos R. <span>Abogado</span></div></div>
+<div class="testimonio-card"><div><div class="estrellas">★★★★★</div><p>"Impecable el servicio del lavadero. La ropa quedó perfecta, con muy buen aroma y lista en tiempo récord. ¡Recomendadísimo!"</p></div><div class="cliente">Valeria M. <span>Lavadero</span></div></div>
+<div class="testimonio-card"><div><div class="estrellas">★★★★★</div><p>"El diseño del tatuaje quedó exactamente como lo imaginé. Muy prolijo, higiénico y con excelente trato profesional."</p></div><div class="cliente">Matías S. <span>Tatuajes</span></div></div>
+<div class="testimonio-card"><div><div class="estrellas">★★★★★</div><p>"Excelente atención del estudio jurídico. Me asesoraron de forma clara y rápida con todos los trámites que necesitaba en Montevideo."</p></div><div class="cliente">Carlos R. <span>Abogado</span></div></div>
+<div class="testimonio-card"><div><div class="estrellas">★★★★★</div><p>"Impecable el servicio del lavadero. La ropa quedó perfecta, con muy buen aroma y lista en tiempo récord. ¡Recomendadísimo!"</p></div><div class="cliente">Valeria M. <span>Lavadero</span></div></div>
+<div class="testimonio-card"><div><div class="estrellas">★★★★★</div><p>"El diseño del tatuaje quedó exactamente como lo imaginé. Muy prolijo, higiénico y con excelente trato profesional."</p></div><div class="cliente">Matías S. <span>Tatuajes</span></div></div></div></div></section>
+
+<section class="solicita-seccion" id="solicita">
+<div class="solicita-box">
+<h2>🚀 ¿NECESITAS UNA PÁGINA WEB?</h2>
+<p>Impulsa tu emprendimiento con un diseño moderno, ultrarrápido y 100% adaptable</p>
+<a href="https://wa.me/59899295848?text=Hola,%20quiero%20solicitar%20una%20p%C3%A1gina%20web" target="_blank" rel="noopener noreferrer" class="btn-solicita">SOLICITA TU WEB AHORA</a>
+</div></section>
+
+<div class="compartir-box">
+<p class="compartir-titulo">🔗 Compartí este portal</p>
+<div class="compartir-botones">
+<button class="btn-compartir copiar" id="btnCopiar" aria-label="Copiar enlace del portal"><span class="ico">📋</span><span class="txt">Copiar enlace</span></button>
+<button class="btn-compartir whatsapp" id="btnWhatsApp" aria-label="Compartir por WhatsApp"><span class="ico">💬</span><span class="txt">WhatsApp</span></button>
+<button class="btn-compartir facebook" id="btnFacebook" aria-label="Compartir en Facebook"><span class="ico">📘</span><span class="txt">Facebook</span></button>
+<button class="btn-compartir twitter" id="btnTwitter" aria-label="Compartir en X (Twitter)"><span class="ico">🐦</span><span class="txt">X / Twitter</span></button>
+<button class="btn-compartir nativo" id="btnNativo" aria-label="Compartir en otras apps"><span class="ico">📤</span><span class="txt">Más...</span></button></div></div>
+
+<section class="contacto" id="contacto">
+<div class="titulo"><h2>📌 CONTACTO</h2><p>Disponibles las 24 horas para atender tus consultas</p></div>
+<div class="contacto-box"><div>
+<p class="info-icon">📍 <strong>Ubicación:</strong> Montevideo, Uruguay</p>
+<p class="info-icon">⏰ <strong>Horario:</strong> Todos los días - Atención 24 horas</p>
+<p class="info-icon">📞 <strong>Teléfono:</strong> <a href="tel:+59899295848" class="tel">099 295 848</a></p>
+<p class="info-icon">📱 <strong>WhatsApp Directo:</strong> <a href="https://wa.me/59899295848" target="_blank" rel="noopener noreferrer" class="wa">Chat de WhatsApp</a></p>
+<p class="info-icon">✉️ <strong>Correo Electrónico:</strong> <a href="mailto:martinsampayo9@gmail.com" class="mail">martinsampayo9@gmail.com</a></p>
+</div>
+<form class="wa-quick-form" id="waQuickForm">
+<h3>⚡ Consulta rápida por WhatsApp</h3>
+<label for="wqNombre">Tu nombre o negocio</label>
+<input type="text" id="wqNombre" placeholder="Ej: Lucía / Estética" required>
+<label for="wqTema">Interés</label>
+<select id="wqTema">
+<option value="Plan Gratis Vercel">Plan Gratis Vercel</option>
+<option value="Plan Básico Web">Plan Básico Web</option>
+<option value="Plan Premium Web" selected>Plan Premium Web</option>
+<option value="Servicios del portal">Servicios del portal</option>
+</select>
+<label for="wqMensaje">Mensaje</label>
+<textarea id="wqMensaje" rows="2" placeholder="Contame brevemente qué necesitás..." required></textarea>
+<button type="submit" class="wa-quick-btn"><i class="fab fa-whatsapp"></i> Enviar a WhatsApp</button></form></div></section>
+
+<div class="fab-stack">
+<a href="https://wa.me/59899295848?text=Hola,%20vengo%20desde%20Tu%20Web%20.COM" target="_blank" rel="noopener noreferrer" class="wa-fab" title="WhatsApp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<button type="button" class="chat-fab" id="chatFab" aria-label="Abrir Asistente Virtual">🤖</button></div>
+
+<div class="chat-container" id="chatContainer" role="dialog" aria-labelledby="chatTitle">
+<div class="chat-header"><div class="chat-title" id="chatTitle"><span>◎</span> Asistente Virtual</div><button type="button" class="chat-cerrar" id="chatCerrar" aria-label="Cerrar chat">X</button></div>
+<div class="chat-body" id="chatBody"><div class="chat-msg bot">¡Hola! 👋 Soy tu asistente en línea. Escríbeme tu consulta sobre servicios o planes web.</div></div>
+<div class="sugerencias-inline" id="sugerenciasInline"></div>
+<div class="chat-input-area"><input type="text" class="chat-input" id="chatInput" placeholder="Escribe tu consulta aquí..." aria-label="Mensaje"><button type="button" class="chat-send-btn" id="chatSend">Enviar</button></div></div>
+
+<footer>
+<div class="footer-top"><div>◎ TU WEB .COM</div><div class="footer-tagline"></div></div>
+<div class="footer-legal"><a href="#" id="btnTerminos">Términos y Condiciones</a><span>•</span><a href="#" id="btnPrivacidad">Política de Privacidad</a></div>
+<p class="copyright-tinmar">&copy; 2026 Tu Web .COM · Montevideo, Uruguay</p></br></footer>
+
+<div class="modal-legal" id="modalTerminos" role="dialog" aria-modal="true" aria-labelledby="tituloTerminos">
+<div class="modal-legal-box">
+<button type="button" class="modal-cerrar" id="cerrarTerminos" aria-label="Cerrar">✕</button>
+<h2 id="tituloTerminos">📄 Términos y Condiciones de Uso</h2>
+<div class="modal-sub">Portal Tu Web .COM · Montevideo, Uruguay</div>
+<h3>1. Información General y Aceptación</h3>
+<p>El portal <strong>Tu Web .COM</strong> opera como un directorio y canal de conexión directa entre clientes y servicios profesionales independientes en Montevideo, Uruguay. Al acceder, navegar y utilizar este sitio web, el usuario acepta de manera expresa los presentes términos y condiciones en su totalidad.</p>
+<h3>2. Servicios Ofrecidos</h3>
+<p>A través de la plataforma se facilita el acceso a diversos servicios profesionales y comerciales, tales como diseño web, asesoramiento jurídico, diseño de tatuajes, servicios de lavadero, masajes y entretenimiento digital.</p>
+<h3>3. Protección de Datos Personales</h3>
+<p>Conforme a la Ley N.º 18.331 de Protección de Datos Personales, toda información de contacto provista voluntariamente será tratada con confidencialidad para coordinar la prestación de los servicios solicitados.</p>
+<div style="margin-top:20px;font-size:11.5px;color:var(--subtexto)">Última actualización: Diciembre 2026</div></div></div>
+
+<div class="modal-legal" id="modalPrivacidad" role="dialog" aria-modal="true" aria-labelledby="tituloPrivacidad">
+<div class="modal-legal-box">
+<button type="button" class="modal-cerrar" id="cerrarPrivacidad" aria-label="Cerrar">X</button>
+<h2 id="tituloPrivacidad">🔒 Política de Privacidad</h2>
+<div class="modal-sub">Portal Tu Web .COM · Montevideo, Uruguay</div>
+<h3>1. Responsable del tratamiento</h3>
+<p>El responsable del tratamiento de los datos es <strong>Tu Web .COM</strong> (Montevideo, Uruguay). Contacto: <a href="mailto:martinsampayo9@gmail.com">martinsampayo9@gmail.com</a>.</p>
+<h3>2. Finalidad</h3>
+<p>Los datos recopilados (consultas, mensajes y WhatsApp) se usan exclusivamente para responder solicitudes y mejorar la experiencia de navegación en el Portal.</p>
+<div style="margin-top:20px;font-size:11.5px;color:var(--subtexto)">Última actualización: Diciembre 2026</div></div></div>
+
+<div class="modal-legal" id="modalSugerencias" role="dialog" aria-modal="true" aria-labelledby="tituloSugerencias">
+<div class="modal-legal-box">
+<button type="button" class="modal-cerrar" id="cerrarSugerencias" aria-label="Cerrar">✕</button>
+<h2 id="tituloSugerencias">💡 Envíanos tu Sugerencia</h2>
+<div class="modal-sub">Ayúdanos a mejorar el Portal</div>
+<p>¿Tienes alguna idea, propuesta o detectaste algo que podamos mejorar? Escríbenos directamente:</p>
+<form class="sug-form" action="https://formsubmit.co/Martinsampayo9@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="¡Nueva Sugerencia en Portal Tu Web .COM!">
+<input type="hidden" name="_captcha" value="false">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<input type="text" name="nombre" placeholder="Tu Nombre" required>
+<input type="email" name="email" placeholder="Tu Correo Electrónico" required>
+<textarea name="sugerencia" placeholder="Escribe tu sugerencia o comentario aquí..." required></textarea>
+<button type="submit" class="sug-btn">ENVIAR SUGERENCIA</button></form></div></div>
+
+<script>(function(){
+document.addEventListener("DOMContentLoaded",function(){
+const el=document.querySelector(".hero-sub .typewriter-text");
+if(!el)return;
+const texto=el.getAttribute("data-text")||"";
+el.textContent="";
+el.classList.add("typewriter-cursor");
+let i=0;
+function paso(){
+if(i<texto.length){el.textContent+=texto.charAt(i);i++;setTimeout(paso,55);}
+else{el.classList.remove("typewriter-cursor");el.classList.add("terminado");}}
+setTimeout(paso,800);});})();
+
+(function(){
+const cont=document.getElementById("bgStars");
+if(!cont)return;
+const n=70;
+for(let i=0;i<n;i++){
+const s=document.createElement("i");
+const size=1+Math.random()*2.5;
+s.style.width=size+"px";s.style.height=size+"px";
+s.style.left=Math.random()*100+"%";s.style.top=Math.random()*100+"%";
+s.style.animationDelay=(Math.random()*3)+"s";
+s.style.animationDuration=(2+Math.random()*3)+"s";
+s.style.opacity=(0.15+Math.random()*0.6);
+cont.appendChild(s);}})();
+
+(function(){
+const cont=document.getElementById("heroParticles");
+if(!cont)return;
+const n=18;
+for(let i=0;i<n;i++){
+const p=document.createElement("i");
+p.style.left=Math.random()*100+"%";p.style.bottom="-10px";
+p.style.animationDuration=(8+Math.random()*12)+"s";
+p.style.animationDelay=(Math.random()*10)+"s";
+const s=2+Math.random()*3;
+p.style.width=s+"px";p.style.height=s+"px";
+cont.appendChild(p);}})();
+
+const menuToggle=document.getElementById("menuToggle");
+const nav=document.getElementById("nav");
+if(menuToggle&&nav){
+menuToggle.addEventListener("click",()=>{
+nav.classList.toggle("abierto");
+const abierto=nav.classList.contains("abierto");
+menuToggle.textContent=abierto?"✕":"☰";
+menuToggle.setAttribute("aria-expanded",abierto);});
+nav.querySelectorAll("a").forEach(a=>{
+a.addEventListener("click",()=>{
+nav.classList.remove("abierto");
+menuToggle.textContent="☰";
+menuToggle.setAttribute("aria-expanded","false");});});}
+
+(function(){
+const container=document.getElementById("toastContainer");
+if(!container)return;
+const MENSAJES=[
+{icono:"🚀",titulo:"Planes Web",texto:'Landing o Web completa. <a href="#planes">Ver planes →</a>',tipo:"morado"},
+
+{icono:"💬",titulo:"WhatsApp Directo",texto:'Atención 24 horas al <a href="https://wa.me/59899295848?text=Hola,%20vengo%20desde%20Tu%20Web%20.COM" target="_blank" rel="noopener">099 295 848</a>',tipo:"verde"}];
+let ultimo=-1;
+function indiceAleatorio(){
+let idx;
+do{idx=Math.floor(Math.random()*MENSAJES.length);}
+while(idx===ultimo&&MENSAJES.length>1);
+ultimo=idx;
+return idx;}
+function mostrarToast(idx){
+const m=MENSAJES[idx];
+const toast=document.createElement("div");
+toast.className="toast "+(m.tipo||"");
+toast.innerHTML=`<div class="toast-icono">${m.icono}</div><div class="toast-cuerpo"><div class="toast-titulo">${m.titulo}</div><div class="toast-texto">${m.texto}</div></div><button class="toast-cerrar" aria-label="Cerrar">X</button>`;
+container.appendChild(toast);
+toast.querySelector(".toast-cerrar")?.addEventListener("click",()=>cerrarToast(toast));
+setTimeout(()=>cerrarToast(toast),5000);}
+function cerrarToast(toast){
+if(!toast||toast.classList.contains("saliendo"))return;
+toast.classList.add("saliendo");
+setTimeout(()=>{if(toast.parentNode)toast.parentNode.removeChild(toast);},400);}
+setTimeout(()=>mostrarToast(indiceAleatorio()),2000);
+setInterval(()=>mostrarToast(indiceAleatorio()),9000);})();
+
+(function(){
+const chatFab=document.getElementById("chatFab");
+const chatContainer=document.getElementById("chatContainer");
+const chatCerrar=document.getElementById("chatCerrar");
+const chatBody=document.getElementById("chatBody");
+const chatInput=document.getElementById("chatInput");
+const chatSend=document.getElementById("chatSend");
+const sugerenciasInline=document.getElementById("sugerenciasInline");
+if(!chatFab||!chatContainer||!chatBody||!chatInput||!chatSend)return;
+const waLink="https://wa.me/59899295848?text=Hola,%20vengo%20desde%20Tu%20Web%20.COM";
+const toastContainer=document.getElementById("toastContainer");
+function toggleChat(estado){
+if(estado){chatContainer.classList.add("abierto");if(toastContainer)toastContainer.style.display="none";}
+else{chatContainer.classList.remove("abierto");if(toastContainer)toastContainer.style.display="flex";}}
+chatFab.addEventListener("click",()=>{toggleChat(!chatContainer.classList.contains("abierto"));});
+chatCerrar?.addEventListener("click",()=>toggleChat(false));
+function mostrarSugerencias(lista){
+if(!sugerenciasInline)return;
+sugerenciasInline.innerHTML="";
+lista.forEach(txt=>{
+const b=document.createElement("button");
+b.textContent=txt;
+b.addEventListener("click",()=>procesarTexto(txt));
+sugerenciasInline.appendChild(b);});}
+function responder(texto){
+const t=texto.toLowerCase().trim();
+const noDisp=`⛔ Este servicio se encuentra <strong>temporalmente NO DISPONIBLE</strong>. Puedes consultar por otros servicios escribiendo a nuestro <a href="${waLink}" target="_blank" rel="noopener">WhatsApp 099 295 848</a>.`;
+if(t.includes("hola")||t.includes("buenas")||t.includes("saludos")||t.includes("inicio")){
+return`¡Hola! 👋 ¿En qué servicio o plan web estás interesado? Puedo darte info sobre nuestros planes o servicios del portal.`;}
+else if(t.includes("plan gratis")||t.includes("gratis")||t.includes("vercel")){
+return`🆓 <strong>Plan Gratis (.vercel.app)</strong> ($0 en hosting Vercel): subdominio <strong>.vercel.app</strong>, SSL/HTTPS, carga rápida adaptable a celulares y botón directo a WhatsApp. <a href="#planes">Ver planes</a> o consultar por <a href="https://wa.me/59899295848?text=Hola,%20me%20interesa%20el%20Plan%20Gratis%20en%20Vercel%20desde%20Tu%20Web%20.COM" target="_blank" rel="noopener">WhatsApp</a>.`;}
+else if(t.includes("plan basico")||t.includes("plan básico")||t.includes("basico")||t.includes("básico")){
+return`💼 <strong>Plan Básico (.com)</strong> (mensual o anual): dominio propio <strong>.com</strong>, Landing Page (1 sección moderna), diseño adaptable a celulares y botón a WhatsApp. <a href="#planes">Ver planes</a> o consultar por <a href="https://wa.me/59899295848?text=Hola,%20me%20interesa%20el%20Plan%20B%C3%A1sico%20(.com)%20desde%20Tu%20Web%20.COM" target="_blank" rel="noopener">WhatsApp</a>.`;}
+else if(t.includes("plan premium")||t.includes("premium")||t.includes("catalogo")||t.includes("catálogo")||t.includes("multipagina")||t.includes("multipágina")){
+return`⭐ <strong>Plan Premium (.com)</strong> (mensual o anual, el más elegido): dominio <strong>.com</strong> incluido, web multipágina, catálogo de productos o servicios, SEO, Google y soporte. <a href="#planes">Ver planes</a> o consultar por <a href="https://wa.me/59899295848?text=Hola,%20me%20interesa%20el%20Plan%20Premium%20(.com)%20desde%20Tu%20Web%20.COM" target="_blank" rel="noopener">WhatsApp</a>.`;}
+
+
+else if(t.includes("tienda")||t.includes("comprar")||t.includes("producto")){
+return`🛒 Explora nuestra Tienda en línea con gran catálogo y productos variados visitándola <a href="https://tinmar.vercel.app" target="_blank" rel="noopener">aquí</a>.`;}
+else if(t.includes("juego")||t.includes("vascolet")||t.includes("jugar")||t.includes("arcade")){
+return`🎮 ¡Tiempo de jugar! Disfruta del clásico juego retro Vascolet directamente online en este <a href="https://webport.itch.io/vascolet1" target="_blank" rel="noopener">enlace</a>.`;}
+else if(t.includes("pagina web")||t.includes("página web")||t.includes("sitio web")||t.includes("diseño web")||t.includes("programacion")||t.includes("desarrollo web")||t.includes("plan")||t.includes("planes")||t.includes("dominio")){
+return`🚀 Contamos con tres opciones: <strong>Plan Gratis (.vercel.app)</strong>, <strong>Plan Básico (.com)</strong> y <strong>Plan Premium (.com)</strong>. Mirá los detalles en <a href="#planes">Planes Web</a> o consultá directo por <a href="${waLink}" target="_blank" rel="noopener">WhatsApp</a>.`;}
+else if(t.includes("horario")||t.includes("abren")||t.includes("atienden")||t.includes("dias")){
+return`⏰ El portal está activo las 24 horas del día. Puedes realizar consultas o solicitar servicios en cualquier momento por <a href="${waLink}" target="_blank" rel="noopener">WhatsApp</a>.`;}
+else if(t.includes("precio")||t.includes("costo")||t.includes("presupuesto")||t.includes("cuanto sale")||t.includes("cuánto sale")||t.includes("tarifa")){
+return`💰 El Plan Gratis es $0 en hosting Vercel; los planes Básico y Premium (.com) tienen opciones mensuales o anuales. Para presupuestos exactos escribinos a <a href="${waLink}" target="_blank" rel="noopener">WhatsApp 099 295 848</a>.`;}
+else if(t.includes("ubicacion")||t.includes("donde estan")||t.includes("donde queda")||t.includes("lugar")||t.includes("montevideo")||t.includes("uruguay")){
+return`📍 Operamos y brindamos atención en Montevideo, Uruguay. Contáctanos al <a href="${waLink}" target="_blank" rel="noopener">099 295 848</a>.`;}
+else if(t.includes("contacto")||t.includes("telefono")||t.includes("whatsapp")||t.includes("mail")||t.includes("correo")){
+return`📞 Nuestro teléfono directo es 099 295 848. Puedes escribirnos a <a href="${waLink}" target="_blank" rel="noopener">WhatsApp</a> o a martinsampayo9@gmail.com.`;}
+else if(t.includes("sugerencia")||t.includes("idea")||t.includes("reclamo")||t.includes("comentario")){
+return`💡 ¡Tus comentarios nos ayudan a crecer! Puedes dejar tu sugerencia usando la opción en el menú inferior o del widget superior.`;}
+else if(t.includes("clima")||t.includes("temperatura")||t.includes("lluvia")||t.includes("tiempo")){
+return`☀️ El clima actual de Montevideo lo podés ver en la tarjeta "Clima" al inicio de la página. Se actualiza automáticamente.`;}
+else{
+mostrarSugerencias(["Plan Gratis","Plan Básico","Plan Premium","Abogado","WhatsApp directo"]);
+return`No estoy seguro de haber entendido 🤔. Probá con alguna de estas opciones o escríbenos directo al <a href="${waLink}" target="_blank" rel="noopener">WhatsApp 099 295 848</a>.`;}}
+function agregarMensaje(remitente,htmlContenido){
+const msg=document.createElement("div");
+msg.className="chat-msg "+remitente;
+msg.innerHTML=htmlContenido;
+chatBody.appendChild(msg);
+chatBody.scrollTop=chatBody.scrollHeight;}
+function procesarTexto(texto){
+if(!texto.trim())return;
+agregarMensaje("user",texto);
+chatInput.value="";
+if(sugerenciasInline)sugerenciasInline.innerHTML="";
+setTimeout(()=>{const r=responder(texto);agregarMensaje("bot",r);},400);}
+chatSend.addEventListener("click",()=>procesarTexto(chatInput.value));
+chatInput.addEventListener("keypress",(e)=>{if(e.key==="Enter")procesarTexto(chatInput.value);});})();
+
+(function(){
+const reloj=document.getElementById("reloj-lluvia");
+if(!reloj)return;
+const horaEl=reloj.querySelector("#hora");
+const fechaEl=reloj.querySelector("#fecha");
+const canvas=reloj.querySelector("canvas");
+if(!horaEl||!fechaEl||!canvas)return;
+const ctx=canvas.getContext("2d");
+const dias=["domingo","lunes","martes","miércoles","jueves","viernes","sábado"];
+const meses=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+function actualizarHora(){
+const a=new Date();
+horaEl.textContent=String(a.getHours()).padStart(2,"0")+":"+String(a.getMinutes()).padStart(2,"0")+":"+String(a.getSeconds()).padStart(2,"0");
+fechaEl.textContent=dias[a.getDay()]+", "+a.getDate()+" de "+meses[a.getMonth()]+" de "+a.getFullYear();}
+actualizarHora();
+setInterval(actualizarHora,1000);
+let gotas=[];
+function ajustar(){
+const r=canvas.getBoundingClientRect();
+canvas.width=r.width;canvas.height=r.height;
+gotas=[];
+for(let i=0;i<18;i++)gotas.push({x:Math.random()*canvas.width,y:Math.random()*canvas.height,l:6+Math.random()*8,v:2+Math.random()*3});}
+function animar(){
+ctx.clearRect(0,0,canvas.width,canvas.height);
+ctx.strokeStyle="#7eefff";ctx.lineWidth=1;
+for(const g of gotas){
+ctx.beginPath();ctx.moveTo(g.x,g.y);ctx.lineTo(g.x,g.y+g.l);ctx.stroke();
+g.y+=g.v;
+if(g.y>canvas.height){g.y=-10;g.x=Math.random()*canvas.width;}}
+requestAnimationFrame(animar);}
+ajustar();animar();
+window.addEventListener("resize",ajustar);})();
+
+const CLIMA_CACHE_KEY="tuweb_clima_mvd_v1";
+
+function renderClimaDatos(contenedor, d){
+const hora=new Date().toLocaleTimeString("es-UY",{hour:"2-digit",minute:"2-digit",timeZone:"America/Montevideo"});
+const nuevoHTML='<div class="clima-body"><div><div class="clima-temp">'+d.temp+'°C</div><div class="clima-desc-small" style="animation: fadeInText .6s ease;">'+d.texto+'</div></div><div class="clima-icon">'+d.icono+'</div></div><div class="clima-detalles"><div>💨 Viento: '+d.viento+' km/h</div><div>💧 Humedad: '+d.humedad+'%</div><div>🌡️ Sensación: '+d.sens+'°C</div><div>🕒 Act.: '+(d.hora||hora)+' hs</div></div>';
+if(contenedor.innerHTML!==nuevoHTML){contenedor.innerHTML=nuevoHTML;}}
+
+async function fetchOpenMeteo(){
+const controller=new AbortController();
+const timer=setTimeout(()=>controller.abort(),6500);
+try{
+const lat=-34.9011,lon=-56.1645;
+const url="https://api.open-meteo.com/v1/forecast?latitude="+lat+"&longitude="+lon+"&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m,is_day&timezone=America%2FMontevideo";
+const res=await fetch(url,{cache:"no-store",signal:controller.signal});
+clearTimeout(timer);
+if(!res.ok)throw new Error("HTTP "+res.status);
+const data=await res.json();
+const actual=data&&data.current;
+if(!actual||typeof actual.temperature_2m!=="number")throw new Error("Datos incompletos");
+const codigo=Number(actual.weather_code);
+const esDia=Number(actual.is_day)===1;
+let icono="☀️",texto="Despejado";
+if(codigo===0){icono=esDia?"☀️":"🌙";texto=esDia?"Cielo despejado y soleado":"Noche despejada y estrellada";}
+else if(codigo===1||codigo===2){icono=esDia?"⛅":"☁️";texto=esDia?"Parcialmente nublado con ratos de sol":"Noche parcialmente nublada";}
+else if(codigo===3){icono="☁️";texto="Cielo nublado";}
+else if(codigo===45||codigo===48){icono="🌫️";texto="Niebla, visibilidad reducida";}
+else if((codigo>=51&&codigo<=57)||(codigo>=61&&codigo<=67)){icono="🌧️";texto="Lluvia intermitente, llevá paraguas";}
+else if(codigo>=71&&codigo<=77){icono="❄️";texto="Nevada ligera, abrigate bien";}
+else if(codigo>=80&&codigo<=82){icono="🌦️";texto="Chaparrones aislados";}
+else if(codigo>=85&&codigo<=86){icono="🌨️";texto="Nevadas dispersas";}
+else if(codigo>=95){icono="⛈️";texto="Tormenta eléctrica, buscá refugio";}
+return{
+temp:Math.round(actual.temperature_2m),
+sens:typeof actual.apparent_temperature==="number"?Math.round(actual.apparent_temperature):Math.round(actual.temperature_2m),
+viento:typeof actual.wind_speed_10m==="number"?Math.round(actual.wind_speed_10m):0,
+humedad:typeof actual.relative_humidity_2m==="number"?Math.round(actual.relative_humidity_2m):0,
+icono,texto};}
+finally{clearTimeout(timer);}}
+
+async function fetchWttrFallback(){
+const controller=new AbortController();
+const timer=setTimeout(()=>controller.abort(),6500);
+try{
+const res=await fetch("https://wttr.in/Montevideo?format=j1",{cache:"no-store",signal:controller.signal});
+clearTimeout(timer);
+if(!res.ok)throw new Error("wttr HTTP "+res.status);
+const json=await res.json();
+const cur=json&&json.current_condition&&json.current_condition[0];
+if(!cur)throw new Error("wttr sin datos");
+const code=Number(cur.weatherCode||0);
+let icono="⛅",texto="Condiciones variables";
+if(code===113){icono="☀️";texto="Despejado";}
+else if(code===116){icono="⛅";texto="Parcialmente nublado";}
+else if(code===119||code===122){icono="☁️";texto="Nublado";}
+else if(code>=176&&code<=359){icono="🌧️";texto="Lluvia / chaparrones";}
+else if(code>=200&&code<=395){icono="⛈️";texto="Actividad eléctrica";}
+return{
+temp:Math.round(Number(cur.temp_C||0)),
+sens:Math.round(Number(cur.FeelsLikeC||cur.temp_C||0)),
+viento:Math.round(Number(cur.windspeedKmph||0)),
+humedad:Math.round(Number(cur.humidity||0)),
+icono,texto};}
+finally{clearTimeout(timer);}}
+
+async function cargarClima(){
+const contenedor=document.getElementById("climaContenedor");
+if(!contenedor)return;
+try{
+let datos;
+try{datos=await fetchOpenMeteo();}
+catch(_){datos=await fetchWttrFallback();}
+datos.hora=new Date().toLocaleTimeString("es-UY",{hour:"2-digit",minute:"2-digit",timeZone:"America/Montevideo"});
+try{localStorage.setItem(CLIMA_CACHE_KEY,JSON.stringify(datos));}catch(_){}
+renderClimaDatos(contenedor,datos);}
+catch(e){
+try{
+const cached=JSON.parse(localStorage.getItem(CLIMA_CACHE_KEY)||"null");
+if(cached&&typeof cached.temp==="number"){
+renderClimaDatos(contenedor,cached);
+return;}}catch(_){}
+contenedor.innerHTML='<div class="clima-error">⚠️ Sin señal del pronóstico.<br><button type="button" class="clima-retry" onclick="cargarClima()">Reintentar</button></div>';}}
+
+window.cargarClima=cargarClima;
+document.addEventListener("DOMContentLoaded",function(){cargarClima();setInterval(cargarClima,300000);});
+
+if(!customElements.get("radio-player")){
+customElements.define("radio-player",class extends HTMLElement{
+constructor(){super();this.attachShadow({mode:"open"});}
+connectedCallback(){
+this.shadowRoot.innerHTML=`<style>:host{display:block;width:100%;height:100%}*{box-sizing:border-box}.radio-container{width:100%;height:100%;min-height:100px;padding:4px;background:transparent;border:none;box-shadow:none;font-family:Arial,sans-serif;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;transition:.4s}.radio-screen{width:100%;min-height:20px;display:flex;align-items:center;justify-content:center;padding:3px 4px;background:transparent;border:none;color:#70efff;font-size:11.5px;font-weight:800;letter-spacing:.4px;text-shadow:0 0 8px rgba(126,239,255,.6)}.radio-song{min-height:13px;display:flex;align-items:center;justify-content:center;color:#c6f8ff;font-size:10.5px;font-weight:700;margin:2px 0;text-shadow:0 0 6px rgba(126,239,255,.4)}.play-button{width:30px;height:30px;border:none;border-radius:50%;background:#c8f7fc;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 0 15px rgba(0,220,240,.5);transition:.2s;margin-top:2px}.play-button:hover{transform:scale(1.1);background:#fff;box-shadow:0 0 20px rgba(0,220,240,.8)}.play-icon{width:0;height:0;border-top:5px solid transparent;border-bottom:5px solid transparent;border-left:8px solid #087f89;margin-left:2px}.pause-icon{display:none;width:8px;height:11px;border-left:2.5px solid #087f89;border-right:2.5px solid #087f89}.playing .play-icon{display:none}.playing .pause-icon{display:block}.live{margin-top:3px;color:#6df1ff;font-size:9.5px;font-weight:800;letter-spacing:.4px;text-shadow:0 0 8px rgba(126,239,255,.5)}audio{display:none}</style><div class="radio-container"><div class="radio-screen"><span id="status">📻 RADIO</span></div><div class="radio-song" id="song">🎶 Música 24/7</div><button class="play-button" id="play" type="button" aria-label="Reproducir radio"><div class="play-icon"></div><div class="pause-icon"></div></button><div class="live" id="live">● PAUSADO</div><audio id="audio" preload="auto" crossorigin="anonymous"><source src="https://ice1.somafm.com/groovesalad-128-mp3" type="audio/mpeg"></audio></div>`;
+this.iniciar();}
+iniciar(){
+const root=this.shadowRoot;
+const cont=root.querySelector(".radio-container");
+const btn=root.querySelector("#play");
+const audio=root.querySelector("#audio");
+const status=root.querySelector("#status");
+const live=root.querySelector("#live");
+const song=root.querySelector("#song");
+if(!cont||!btn||!audio||!status||!live||!song)return;
+const canciones=["🎶 Sonando: Remix 🔥","🎵 DJ Flow 😎","🔥 Música activa","🎧 Trap Mix"];
+let idx=0;
+setInterval(()=>{idx=(idx+1)%canciones.length;song.textContent=canciones[idx];},4000);
+btn.addEventListener("click",async()=>{
+if(audio.paused){
+try{
+status.textContent="⏳ CONECTANDO";
+live.textContent="● CONECTANDO";
+if(audio.readyState===0){audio.load();}
+await new Promise(resolve=>setTimeout(resolve,100));
+await audio.play();
+cont.classList.add("playing");
+status.textContent="⚡ EN VIVO";
+live.textContent="● EN VIVO";}
+catch(e){
+cont.classList.remove("playing");
+status.textContent="⚠️ ERROR";
+live.textContent="● TOCA PARA REINTENTAR";
+console.error("Error al reproducir:",e);}}
+else{
+audio.pause();
+cont.classList.remove("playing");
+status.textContent="📻 PAUSADA";
+live.textContent="● PAUSADO";}});
+audio.addEventListener("playing",()=>{
+cont.classList.add("playing");
+status.textContent="⚡ EN VIVO";
+live.textContent="● EN VIVO";});
+audio.addEventListener("waiting",()=>{
+status.textContent="⏳ BUFFERING";
+live.textContent="● CARGANDO...";});
+audio.addEventListener("pause",()=>{
+if(!audio.ended){
+cont.classList.remove("playing");
+status.textContent="📻 PAUSADA";
+live.textContent="● PAUSADO";}});}});}
+
+(function(){
+const modalTerminos=document.getElementById("modalTerminos");
+const btnTerminos=document.getElementById("btnTerminos");
+const cerrarTerminos=document.getElementById("cerrarTerminos");
+if(btnTerminos&&modalTerminos){
+btnTerminos.addEventListener("click",e=>{e.preventDefault();modalTerminos.classList.add("abierto");});
+cerrarTerminos?.addEventListener("click",()=>modalTerminos.classList.remove("abierto"));}
+const modalPrivacidad=document.getElementById("modalPrivacidad");
+const btnPrivacidad=document.getElementById("btnPrivacidad");
+const cerrarPrivacidad=document.getElementById("cerrarPrivacidad");
+if(btnPrivacidad&&modalPrivacidad){
+btnPrivacidad.addEventListener("click",e=>{e.preventDefault();modalPrivacidad.classList.add("abierto");});
+cerrarPrivacidad?.addEventListener("click",()=>modalPrivacidad.classList.remove("abierto"));}
+const modalSugerencias=document.getElementById("modalSugerencias");
+const cerrarSugerencias=document.getElementById("cerrarSugerencias");
+const abrirSugerencias=e=>{e.preventDefault();modalSugerencias?.classList.add("abierto");};
+document.getElementById("btnSugerencias")?.addEventListener("click",abrirSugerencias);
+document.getElementById("navBtnSugerencias")?.addEventListener("click",abrirSugerencias);
+document.getElementById("widgetSugerencia")?.addEventListener("click",abrirSugerencias);
+if(cerrarSugerencias&&modalSugerencias){
+cerrarSugerencias.addEventListener("click",()=>modalSugerencias.classList.remove("abierto"));}
+document.addEventListener("keydown",e=>{
+if(e.key==="Escape"){
+modalTerminos?.classList.remove("abierto");
+modalPrivacidad?.classList.remove("abierto");
+modalSugerencias?.classList.remove("abierto");}});})();
+
+(function(){
+const btn=document.getElementById("backToTop");
+if(!btn)return;
+window.addEventListener("scroll",()=>{
+if(window.scrollY>400)btn.classList.add("visible");
+else btn.classList.remove("visible");});
+btn.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));})();
+
+(function(){
+const urlPortal="https://tuweb.com";
+const titulo="Tu Web .COM · Servicios y Diseño Web en Montevideo";
+const texto="Mirá Tu Web .COM 👉 diseño web profesional y servicios en Montevideo. Atención 24h.";
+const btnCopiar=document.getElementById("btnCopiar");
+if(btnCopiar){
+btnCopiar.addEventListener("click",async()=>{
+const txtOriginal=btnCopiar.querySelector(".txt");
+const icoOriginal=btnCopiar.querySelector(".ico");
+try{
+if(navigator.clipboard&&window.isSecureContext){
+await navigator.clipboard.writeText(urlPortal);}
+else{
+const ta=document.createElement("textarea");
+ta.value=urlPortal;
+ta.style.position="fixed";ta.style.opacity="0";
+document.body.appendChild(ta);
+ta.select();
+document.execCommand("copy");
+document.body.removeChild(ta);}
+btnCopiar.classList.add("copiado");
+if(icoOriginal)icoOriginal.textContent="✅";
+if(txtOriginal)txtOriginal.textContent="¡Copiado!";
+setTimeout(()=>{
+btnCopiar.classList.remove("copiado");
+if(icoOriginal)icoOriginal.textContent="📋";
+if(txtOriginal)txtOriginal.textContent="Copiar enlace";},2000);}
+catch(e){alert("No se pudo copiar. Copiá manualmente: "+urlPortal);}});}
+document.getElementById("btnWhatsApp")?.addEventListener("click",()=>{
+const msg=encodeURIComponent(texto+"\n\n"+urlPortal);
+window.open("https://wa.me/?text="+msg,"_blank","noopener,noreferrer");});
+document.getElementById("btnFacebook")?.addEventListener("click",()=>{
+const u=encodeURIComponent(urlPortal);
+window.open("https://www.facebook.com/sharer/sharer.php?u="+u,"_blank","noopener,noreferrer,width=600,height=500");});
+document.getElementById("btnTwitter")?.addEventListener("click",()=>{
+const t=encodeURIComponent(titulo);
+const u=encodeURIComponent(urlPortal);
+window.open("https://twitter.com/intent/tweet?text="+t+"&url="+u,"_blank","noopener,noreferrer,width=600,height=500");});
+const btnNativo=document.getElementById("btnNativo");
+if(btnNativo&&navigator.share){
+btnNativo.classList.add("soportado");
+btnNativo.addEventListener("click",async()=>{
+try{await navigator.share({title:titulo,text:texto,url:urlPortal});}
+catch(e){if(e.name!=="AbortError")console.warn("Share error:",e);}});}})();
+
+(function(){
+const form=document.getElementById("waQuickForm");
+if(!form)return;
+form.addEventListener("submit",function(e){
+e.preventDefault();
+const nombre=document.getElementById("wqNombre")?.value.trim()||"";
+const tema=document.getElementById("wqTema")?.value||"";
+const mensaje=document.getElementById("wqMensaje")?.value.trim()||"";
+const texto=`Hola! Soy *${nombre}*.%0AMe interesa: *${tema}*.%0A%0AConsulta: ${encodeURIComponent(mensaje)}`;
+window.open(`https://wa.me/59899295848?text=${texto}`,"_blank","noopener,noreferrer");});})();</script></body></html>
