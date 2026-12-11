@@ -143,15 +143,13 @@ radio-player{display:block;width:100%;height:100%}
 .btn-plan.premium{background:linear-gradient(90deg,var(--azul),var(--verde-neon));color:#001321;box-shadow:0 4px 20px rgba(0,255,136,.25)}
 .btn-plan.premium:hover{filter:brightness(1.08);transform:translateY(-2px)}
 
-.carrusel-testimonios{width:100%;max-width:1250px;margin:auto;overflow:hidden;position:relative;padding:10px 0;cursor:pointer;user-select:none}
+.carrusel-testimonios{width:100%;max-width:1250px;margin:auto;overflow:hidden;position:relative;padding:22px 0}
 .carrusel-testimonios::before,.carrusel-testimonios::after{content:"";position:absolute;top:0;bottom:0;width:80px;z-index:2;pointer-events:none}
-.carrusel-testimonios::before{left:0;background:linear-gradient(90deg,rgba(6,19,35,.7),transparent)}
-.carrusel-testimonios::after{right:0;background:linear-gradient(270deg,rgba(6,19,35,.7),transparent)}
-.carrusel-track{display:flex;gap:18px;width:max-content;animation:carruselMov 25s linear infinite}
-.carrusel-track:hover,.carrusel-testimonios.pausado .carrusel-track{animation-play-state:paused}
-.carrusel-testimonios.pausado .testimonio-card{border-color:rgba(8,189,245,.65)}
-.testimonio-card{background:rgba(11,27,46,.82);backdrop-filter:blur(8px);border:1px solid var(--border);border-radius:15px;padding:20px;box-shadow:0 5px 20px rgba(0,0,0,.2);display:flex;flex-direction:column;justify-content:space-between;width:360px;flex-shrink:0;transition:.35s}
-.testimonio-card:hover{transform:translateY(-8px) scale(1.02);border-color:var(--azul);box-shadow:0 15px 35px rgba(8,189,245,.3)}
+.carrusel-testimonios::before{left:0;background:linear-gradient(90deg,rgba(6,19,35,.75),transparent)}
+.carrusel-testimonios::after{right:0;background:linear-gradient(270deg,rgba(6,19,35,.75),transparent)}
+.carrusel-track{display:flex;align-items:center;gap:18px;width:max-content;animation:carruselMov 38s linear infinite;will-change:transform}
+.testimonio-card{background:rgba(11,27,46,.82);backdrop-filter:blur(8px);border:1px solid var(--border);border-radius:15px;padding:20px;box-shadow:0 5px 20px rgba(0,0,0,.2);display:flex;flex-direction:column;justify-content:space-between;width:360px;flex-shrink:0;transform:scale(1);transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease,background .28s ease}
+.testimonio-card.en-frente{transform:scale(1.06);border-color:var(--azul);background:rgba(15,41,66,.95);box-shadow:0 14px 32px rgba(8,189,245,.28);z-index:1}
 .estrellas{color:#f59e0b;font-size:15px;margin-bottom:8px}
 .testimonio-card p{color:var(--subtexto);font-size:12.5px;line-height:1.5;margin-bottom:14px;font-style:italic}
 .cliente{font-weight:bold;color:var(--texto);font-size:12.5px;display:flex;justify-content:space-between;align-items:center}
@@ -432,7 +430,7 @@ document.addEventListener("keydown",e=>{const b=e.key==="F12"||e.key==="F8"||(e.
 </div></div></section>
 
 <section aria-label="Testimonios de sitios web creados">
-<div class="carrusel-testimonios" id="carruselTestimonios" title="Tocá o hacé clic para pausar o reanudar" aria-pressed="false">
+<div class="carrusel-testimonios" id="carruselTestimonios">
 <div class="carrusel-track">
 <div class="testimonio-card"><div><div class="estrellas">★★★★★</div><p>"Quedó tremenda la web de nuestro lavadero en La Unión. Los clientes ven servicios, horarios y escriben directo por WhatsApp desde el celu."</p></div><div class="cliente">Lavadero La Unión <span>Web Lavadero · La Unión</span></div></div>
 <div class="testimonio-card"><div><div class="estrellas">★★★★★</div><p>"La web quedó súper prolija, clara y profesional para el estudio jurídico y notarial. Transmitió confianza desde el primer día."</p></div><div class="cliente">Dr. Pablo Alesandre <span>Web Abogado &amp; Escribano</span></div></div>
@@ -591,10 +589,28 @@ menuToggle.setAttribute("aria-expanded","false");});});}
 
 (function(){
 const carrusel=document.getElementById("carruselTestimonios");
-if(!carrusel)return;
-carrusel.addEventListener("click",()=>{
-const pausado=carrusel.classList.toggle("pausado");
-carrusel.setAttribute("aria-pressed",String(pausado));});})();
+const tarjetas=carrusel?.querySelectorAll(".testimonio-card");
+if(!carrusel||!tarjetas||!tarjetas.length)return;
+
+function actualizarFrente(){
+const rectCarrusel=carrusel.getBoundingClientRect();
+const centroX=rectCarrusel.left+rectCarrusel.width/2;
+let masCercana=null;
+let menorDistancia=Infinity;
+
+tarjetas.forEach(card=>{
+const r=card.getBoundingClientRect();
+const cardCentro=r.left+r.width/2;
+const dist=Math.abs(centroX-cardCentro);
+if(dist<menorDistancia){
+menorDistancia=dist;
+masCercana=card;}});
+
+tarjetas.forEach(card=>{
+card.classList.toggle("en-frente",card===masCercana);});
+requestAnimationFrame(actualizarFrente);}
+
+requestAnimationFrame(actualizarFrente);})();
 
 (function(){
 const container=document.getElementById("toastContainer");
